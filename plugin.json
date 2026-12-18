@@ -1,0 +1,17 @@
+{
+  "name": "sal-help-center-self-service-docs",
+  "displayName": "Structuring Searchable Help Centers That Deflect Repetitive Tickets (Xây dựng Trung tâm trợ giúp dễ tra cứu giúp giảm thiểu ticket lặp lại)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sal-help-center-self-service-docs",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Structuring Searchable Help Centers That Deflect Repetitive Tickets | Xây dựng Trung tâm trợ giúp dễ tra cứu giúp giảm thiểu ticket lặp lại - Thiết kế Help Center tự phục vụ với cấu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sal-help-center-self-service-docs (Xây dựng Trung tâm trợ giúp dễ tra cứu giúp giảm thiểu ticket lặp lại) to my current task",
+    "Validate inputs and checklist for sal-help-center-self-service-docs"
+  ]
+}
